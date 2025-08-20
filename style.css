@@ -1,0 +1,135 @@
+@font-face {
+    font-family: 'fut';
+    src: url(EASPORTS15.ttf);
+}
+#pai{
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    /* organiza horizontal */
+    justify-content: space-evenly;
+    /* organiza vertical */
+    align-items: center;
+}
+.filho{
+    
+    width: 20%;
+    height: 70%;
+    display: flex;
+    /* mudando direção */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* aumentando espaço entre items */
+    gap: 15px;
+}
+.filho img{
+    width: 100%;
+}
+h1{
+    text-align: center;
+    font-family: 'fut';
+}
+#avo{
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    /* organiza horizontal */
+    justify-content: space-evenly;
+    /* organiza vertical */
+    align-items: center;
+
+}
+.neto{
+    
+    width: 20%;
+    height: 60%;
+    display: flex;
+    /* mudando direção */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* aumentando espaço entre items */
+    gap: 15px;
+}
+.neto img{
+width: 80%;
+}
+
+
+.botao-comprar {
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    font-weight: bold;
+}
+
+.botao-comprar:hover {
+    background-color: #45a049;
+}
+
+.botao-comprar:active {
+    transform: translateY(2px);
+}
+.linha{
+    display: inline;
+    width: 100px;
+    height: 100px;
+    margin-left: 70px;
+}
+.linha-bloco{
+    display: inline-block;
+    width: 60%;
+    height: 300px;
+    margin-top: 100px;
+    margin: auto;
+}
+.linha{
+    font-family: 'fut';
+}
+/* Estilizando o contêiner principal */
+.caixa-pesquisa {
+    display: flex; /* Alinha o campo de entrada e o botão na mesma linha */
+    align-items: center; /* Centraliza verticalmente */
+    border: 2px solid #ccc;
+    border-radius: 25px; /* Bordas arredondadas para a caixa de pesquisa */
+    padding: 5px;
+    width: 300px;
+  }
+  
+  /* Estilizando o campo de entrada (input) */
+  .campo-pesquisa {
+    border: none; /* Remove a borda padrão do input */
+    outline: none; /* Remove a borda de foco azul que aparece ao clicar */
+    background: transparent;
+    padding: 10px 15px;
+    font-size: 16px;
+    flex-grow: 1; /* Faz com que o input ocupe todo o espaço disponível */
+  }
+  
+  /* Estilizando o botão de pesquisa */
+  .botao-pesquisa {
+    background-color: #007bff; /* Cor de fundo azul */
+    color: white; /* Cor do texto */
+    border: none;
+    border-radius: 20px; /* Bordas arredondadas */
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  /* Efeito ao passar o mouse no botão */
+  .botao-pesquisa:hover {
+    background-color: #0056b3; /* Escurece o azul */
+  }
+  
